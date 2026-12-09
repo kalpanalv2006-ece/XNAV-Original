@@ -1,0 +1,11 @@
+Noise_Level,Correlation_Score,Navigation_Status
+0.05,0.9994485386622058,Signal Detected
+0.1,0.9979009480967342,Signal Detected
+0.15,0.9957873800488078,Signal Detected
+0.2,0.9925849099560003,Signal Detected
+0.25,0.9875399928127163,Signal Detected
+0.3,0.9840508174247847,Signal Detected
+0.35,0.9748529605593171,Signal Detected
+0.4,0.9692849249349776,Signal Detected
+0.45,0.9606411341067663,Signal Detected
+0.5,0.9616616801900821,Signal Detected
